@@ -1,0 +1,6 @@
+{
+  "name": "SM Digital Studio",
+  "description": "Premium digital agency specializing in modern website development, interactive dashboards, and creative graphic design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

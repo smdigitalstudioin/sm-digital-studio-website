@@ -1,0 +1,1565 @@
+{
+  "version": "3.0.0",
+  "lastUpdated": "2026-08-17T16:59:51.866Z",
+  "siteSettings": {
+    "siteName": "SM DIGITAL STUDIO",
+    "tagline": "DESIGN • DEVELOP • ANALYZE",
+    "logoUrl": "/logo.png",
+    "aboutTitle": "Building Digital Solutions for Growing Businesses",
+    "aboutSubtitle": "SM DIGITAL STUDIO is an online digital studio combining creativity, technology, data, and digital content to help businesses build a stronger and more professional digital presence.",
+    "journeyTitle": "From an Idea to a Digital Studio",
+    "journeyText1": "SM DIGITAL STUDIO started with a simple vision — to bring design, development, data, and digital content together under one studio. We began by exploring different areas of digital work and turning ideas into practical projects.",
+    "journeyText2": "As we continue to grow, we are building our portfolio, expanding our capabilities, and working towards helping more small and growing businesses communicate, present, and grow digitally. Every project is an opportunity to learn, create, and deliver something meaningful.",
+    "missionText": "To create practical, creative, and technology-driven digital solutions that help businesses build their brand, communicate effectively, and grow their digital presence.",
+    "visionText": "To become a trusted digital studio where businesses can access design, development, data, and digital content solutions through one reliable creative and technology partner.",
+    "valuesText": "Creativity • Quality • Transparency • Innovation • Continuous Learning • Reliability • Client Focus",
+    "founderText": "SM Digital Studio leadership combines expertise across software engineering, business intelligence analytics, and commercial graphic design.",
+    "foundersTitle": "Founders & Leadership",
+    "founder1Name": "Sangamithran S",
+    "founder1Role": "Co-Founder & Lead Software Engineer",
+    "founder1Bio": "Specializes in full-stack web applications, interactive dashboards, and scalable digital tools. Passionate about building high-converting, clean software solutions.",
+    "founder1Photo": "",
+    "founder2Name": "Co-Founder & Creative Director",
+    "founder2Role": "Co-Founder & Head of Visual Design",
+    "founder2Bio": "Leads commercial graphic design, poster illustration, video asset creation, and brand identity. Dedicated to crafting memorable digital experiences that elevate brands.",
+    "founder2Photo": "",
+    "heroBadge": "DESIGN • DEVELOP • ELEVATE",
+    "heroTitle": "We Create Digital Experiences That Make Brands Stand Out.",
+    "heroSubtitle": "From creative posters and engaging videos to modern websites and powerful dashboards, we turn ideas into professional digital experiences designed to make an impact.",
+    "heroPrimaryCtaText": "View Our Work",
+    "heroPrimaryCtaLink": "/portfolio",
+    "heroSecondaryCtaText": "Let's Work Together",
+    "heroSecondaryCtaLink": "/contact",
+    "processHeroBadge": "Proven Methodology",
+    "processHeroTitle": "Our 7-Step Working Process",
+    "processHeroSubtitle": "From initial requirement discussion to final launch and 24/7 post-delivery assistance, we follow a transparent, structured workflow.",
+    "processCtaText": "Initiate Step 1: Schedule Requirement Discussion",
+    "processCtaLink": "/request-quote",
+    "servicesSectionBadge": "Our Core Specializations",
+    "servicesSectionTitle": "High-Impact Services Built for Business Growth",
+    "servicesSectionSubtitle": "From high-converting web applications to automated executive analytics and luxury branding, we engineer complete digital solutions.",
+    "whyChooseUsBadge": "Why SM Digital Studio",
+    "whyChooseUsTitle": "Engineered for Performance, Speed & Creative Distinction",
+    "whyChooseUsSubtitle": "We bridge software engineering, executive data analytics, and commercial graphic design into a unified, high-performing studio partner.",
+    "featuredProjectsBadge": "Selected Works",
+    "featuredProjectsTitle": "Featured Case Studies",
+    "featuredProjectsSubtitle": "Explore how we helped clients launch high-converting websites, automated executive dashboards, and luxury marketing campaigns.",
+    "ctaBannerBadge": "Ready to Scale Your Brand?",
+    "ctaBannerTitle": "Let’s Build Something Extraordinary Together",
+    "ctaBannerSubtitle": "Partner with SM DIGITAL STUDIO for high-converting web applications, automated business intelligence dashboards, and luxury graphic design.",
+    "ctaPrimaryText": "Request Free Quote",
+    "ctaPrimaryLink": "/request-quote",
+    "ctaSecondaryText": "Contact Studio",
+    "ctaSecondaryLink": "/contact",
+    "ctaTrustBadge1": "Fast 24h Initial Response",
+    "ctaTrustBadge2": "Zero Obligation Proposal",
+    "ctaTrustBadge3": "100% Code & Asset Ownership"
+  },
+  "contactInfo": {
+    "email": "contact@smdigitalstudio.com",
+    "phone": "+1 (555) 123-4567",
+    "address": "Tech Innovation Hub, Suite 400, Global City",
+    "hours": "Monday – Sunday: 9:00 AM – 9:00 PM IST",
+    "whatsapp": "+15551234567"
+  },
+  "socialLinks": {
+    "github": "https://github.com/sm-digital-studio",
+    "linkedin": "https://linkedin.com/company/sm-digital-studio",
+    "instagram": "https://instagram.com/smdigitalstudio",
+    "twitter": ""
+  },
+  "projects": [
+    {
+      "id": "proj-watch-poster",
+      "title": "Chronos Luxe - Luxury Watch Poster",
+      "category": "Design",
+      "subcategory": "Product",
+      "shortDescription": "High-end typographic promotional poster for a Swiss horology masterpiece with dark metallic aesthetic.",
+      "longDescription": "Created a captivating advertisement poster for Chronos Luxe featuring lighting adjustments, micro-detail shadow composition, and premium serif typography. Designed to convey heritage craftsmanship and modern luxury.",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Graphic Design",
+        "Photoshop",
+        "Typography",
+        "Luxury Brand"
+      ],
+      "client": "Chronos Swiss Horology",
+      "year": "2026",
+      "isFeatured": true,
+      "features": [
+        "Multi-pass lighting composition",
+        "Ultra-high 300 DPI print-ready layout",
+        "CMYK & RGB optimized digital variants",
+        "Custom vector brand insignia"
+      ],
+      "toolsUsed": [
+        "Photoshop",
+        "Illustrator",
+        "Figma"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-rest-web",
+      "title": "Aura Dining - Luxury Restaurant Website",
+      "category": "Websites",
+      "subcategory": "Restaurant",
+      "shortDescription": "Modern, high-converting restaurant portal with online reservation engine and interactive menu.",
+      "longDescription": "Designed and engineered a full-featured web experience for Aura Dining. Includes a smooth table booking system, interactive food menu filtered by dietary preferences, and integrated Google Maps location guidance.",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "React",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Online Reservations"
+      ],
+      "client": "Aura Culinary Group",
+      "year": "2026",
+      "githubUrl": "https://github.com/sm-digital-studio/aura-restaurant-web",
+      "liveUrl": "https://aura-dining-demo.example.com",
+      "isFeatured": true,
+      "kpis": [
+        {
+          "label": "Table Booking Growth",
+          "value": "+142%"
+        },
+        {
+          "label": "Lighthouse Performance",
+          "value": "99/100"
+        },
+        {
+          "label": "Mobile Bounce Rate",
+          "value": "-38%"
+        }
+      ],
+      "features": [
+        "Instant online table reservation engine",
+        "Interactive filtered digital food & beverage menu",
+        "Automated email booking receipts",
+        "Smooth scroll cuisine presentation"
+      ],
+      "toolsUsed": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Motion"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-sales-dash",
+      "title": "Enterprise Retail Sales Dashboard",
+      "category": "Dashboards",
+      "subcategory": "Sales",
+      "shortDescription": "Interactive BI dashboard tracking quarterly revenue, profit margins, and regional sales velocity.",
+      "longDescription": "Engineered an executive data dashboard digesting over 250,000 transaction rows into real-time KPI metrics. Features automated Power Query pipelines, dynamic slicers, and margin forecasting models.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Power BI",
+        "Excel",
+        "Data Modeling",
+        "DAX",
+        "Analytics"
+      ],
+      "client": "Vanguard Retail Inc.",
+      "year": "2026",
+      "isFeatured": true,
+      "kpis": [
+        {
+          "label": "Data Refresh Time",
+          "value": "1.2 sec"
+        },
+        {
+          "label": "Decision Time Saved",
+          "value": "15 hrs/wk"
+        },
+        {
+          "label": "Revenue Visibility",
+          "value": "100%"
+        }
+      ],
+      "features": [
+        "Interactive quarterly trend forecasting",
+        "Dynamic multi-region revenue comparison slicers",
+        "Automated inventory turn alerts",
+        "Executive PDF one-click report generator"
+      ],
+      "toolsUsed": [
+        "Excel Power Query",
+        "Power BI",
+        "DAX",
+        "VBA"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-tech-fest",
+      "title": "FutureX Tech Fest - Event Campaign",
+      "category": "Design",
+      "subcategory": "Event",
+      "shortDescription": "Futuristic event poster and promotional suite with vibrant neon gradient aesthetics for international tech summit.",
+      "longDescription": "Comprehensive promotional visual campaign for FutureX Summit. Included main stage poster, speaker highlight social graphics, and digital billboards designed to maximize attendee registration.",
+      "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Graphic Design",
+        "Poster",
+        "Event Branding",
+        "Illustrator"
+      ],
+      "client": "FutureX Global Tech",
+      "year": "2026",
+      "isFeatured": true,
+      "features": [
+        "3D geometric typography styling",
+        "Omnichannel social media campaign assets",
+        "High contrast outdoor billboard vector render"
+      ],
+      "toolsUsed": [
+        "Illustrator",
+        "Photoshop",
+        "Figma"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-enfield-poster",
+      "title": "Royal Enfield Heritage - Poster Design",
+      "category": "Design",
+      "subcategory": "Promotional",
+      "shortDescription": "Vintage-modern brand poster honoring classic motorcycle heritage and rugged adventurer aesthetic.",
+      "longDescription": "Custom vintage artwork celebrating classic motorcycling culture. Features textured background overlays, retro typography, and stylized vector bike rendering.",
+      "image": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Brand Design",
+        "Illustrator",
+        "Vintage Graphic",
+        "Social Media"
+      ],
+      "client": "Heritage Rides Club",
+      "year": "2025",
+      "isFeatured": true,
+      "features": [
+        "Custom vector linework illustration",
+        "Authentic vintage noise grain & parchment texture",
+        "Merchandise apparel print file included"
+      ],
+      "toolsUsed": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-biz-dash",
+      "title": "Executive Financial & Operational Dashboard",
+      "category": "Dashboards",
+      "subcategory": "Finance",
+      "shortDescription": "Comprehensive financial health metrics tracking EBITDA, burn rate, liquidity ratios, and cashflow.",
+      "longDescription": "Built a C-suite financial monitoring portal in Excel and Tableau. Allows leadership to conduct dynamic scenario analysis (Best Case, Base Case, Stress Test) with instant visual breakdown.",
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Tableau",
+        "Financial Modeling",
+        "Excel",
+        "VBA"
+      ],
+      "client": "Apex Capital Partners",
+      "year": "2026",
+      "isFeatured": true,
+      "kpis": [
+        {
+          "label": "Forecast Accuracy",
+          "value": "98.4%"
+        },
+        {
+          "label": "Monthly Close Time",
+          "value": "-4 Days"
+        },
+        {
+          "label": "Scenario Speed",
+          "value": "Instant"
+        }
+      ],
+      "features": [
+        "Interactive cash flow burn rate slider",
+        "EBITDA & Net Profit dynamic waterfall chart",
+        "Departmental expense variance tracking",
+        "Automated financial anomaly flagger"
+      ],
+      "toolsUsed": [
+        "Excel Advanced",
+        "Tableau Desktop",
+        "SQL"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-landing-saas",
+      "title": "Nexus Cloud AI - SaaS Landing Page",
+      "category": "Websites",
+      "subcategory": "Landing Page",
+      "shortDescription": "High-converting SaaS product page with interactive feature demo, dark glassmorphism, and live chat widget.",
+      "longDescription": "Created a conversion-focused landing page for an AI developer platform. Includes interactive API playground preview, live pricing calculator, and trust badges resulting in a 4.2% lead conversion rate.",
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "React",
+        "Tailwind",
+        "Landing Page",
+        "Conversion Rate"
+      ],
+      "client": "Nexus AI Technologies",
+      "year": "2026",
+      "githubUrl": "https://github.com/sm-digital-studio/nexus-saas-landing",
+      "liveUrl": "https://nexus-ai-demo.example.com",
+      "isFeatured": false,
+      "kpis": [
+        {
+          "label": "Conversion Rate",
+          "value": "4.2%"
+        },
+        {
+          "label": "Load Time",
+          "value": "0.6s"
+        }
+      ],
+      "features": [
+        "Interactive pricing calculator widget",
+        "Interactive code snippet toggle",
+        "Full SEO structured markup"
+      ],
+      "toolsUsed": [
+        "React",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-inventory-dash",
+      "title": "Supply Chain & Inventory Control Dashboard",
+      "category": "Dashboards",
+      "subcategory": "Operations",
+      "shortDescription": "Automated inventory tracker with safety stock reorder alerts, supplier SLA scoring, and SKU velocity.",
+      "longDescription": "Built an Excel Power Query & VBA inventory control hub that alerts logistics managers prior to stockout conditions, tracking turnover days and warehouse capacity.",
+      "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Excel",
+        "Power Query",
+        "VBA",
+        "Logistics"
+      ],
+      "client": "LogiX Logistics",
+      "year": "2026",
+      "isFeatured": false,
+      "kpis": [
+        {
+          "label": "Stockout Reduction",
+          "value": "-85%"
+        },
+        {
+          "label": "SKUs Tracked",
+          "value": "12,500+"
+        }
+      ],
+      "features": [
+        "Automated conditional highlight alerts",
+        "Warehouse bin capacity heatmaps",
+        "Supplier delivery SLA scorecard"
+      ],
+      "toolsUsed": [
+        "Excel Macro",
+        "VBA",
+        "Power Query"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-hr-dash",
+      "title": "Talent & HR Analytics Dashboard",
+      "category": "Dashboards",
+      "subcategory": "KPI & Analytics",
+      "shortDescription": "Employee retention metrics, hiring pipeline efficiency, and organizational performance heatmaps.",
+      "longDescription": "Power BI dashboard visualizing company-wide headcount trends, time-to-hire, training completion rates, and exit survey sentiment analysis.",
+      "image": "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Power BI",
+        "HR Tech",
+        "Analytics"
+      ],
+      "client": "Global Horizon Enterprise",
+      "year": "2025",
+      "isFeatured": false,
+      "kpis": [
+        {
+          "label": "Time-To-Hire Cut",
+          "value": "12 Days"
+        },
+        {
+          "label": "Retention Insight",
+          "value": "100%"
+        }
+      ],
+      "features": [
+        "Hiring funnel conversion breakdown",
+        "Departmental retention matrix",
+        "Salary benchmarking visualizer"
+      ],
+      "toolsUsed": [
+        "Power BI",
+        "DAX"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-realestate-poster",
+      "title": "Skyline Residences - Luxury Real Estate Poster",
+      "category": "Design",
+      "subcategory": "Business",
+      "shortDescription": "Elegant architectural print advertisement for penthouse luxury living.",
+      "longDescription": "Premium architectural advertisement for luxury penthouses. Balanced minimalist serif typography with high-key interior photograph framing.",
+      "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Design",
+        "Real Estate",
+        "Print Marketing"
+      ],
+      "client": "Skyline Properties",
+      "year": "2026",
+      "isFeatured": false,
+      "features": [
+        "Floorplan inset feature framing",
+        "300 DPI print ready",
+        "High-key lighting balance"
+      ],
+      "toolsUsed": [
+        "Photoshop",
+        "InDesign"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-health-poster",
+      "title": "MediCare Pulse - Healthcare Awareness Poster",
+      "category": "Design",
+      "subcategory": "Promotional",
+      "shortDescription": "Clean, trustworthy medical campaign graphic highlighting preventative cardiac care.",
+      "longDescription": "Modern healthcare infographic poster designed for clinics and hospitals to communicate preventative wellness measures with calm, professional aesthetics.",
+      "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Design",
+        "Healthcare",
+        "Infographic"
+      ],
+      "client": "MediCare Health Network",
+      "year": "2025",
+      "isFeatured": false,
+      "features": [
+        "Accessible high-contrast typography",
+        "Medical vector icons",
+        "Multilingual support layout"
+      ],
+      "toolsUsed": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-apex-video",
+      "title": "Apex Motors - Cinematic Product Commercial",
+      "category": "Video Editing",
+      "subcategory": "Promotional",
+      "shortDescription": "4K cinematic commercial promo featuring speed ramping, custom sound design, and color grading.",
+      "longDescription": "Engineered an adrenaline-fueled commercial video advertisement for Apex Motors. Cut together multi-cam footage with fast pacing, sound design hits, custom typography overlays, and DaVinci Resolve color grading.",
+      "image": "https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Video Editing",
+        "Commercial",
+        "Premiere Pro",
+        "Color Grading",
+        "Sound Design"
+      ],
+      "client": "Apex Performance Motors",
+      "year": "2026",
+      "isFeatured": true,
+      "kpis": [
+        {
+          "label": "Video Views",
+          "value": "1.2M+"
+        },
+        {
+          "label": "Engagement Rate",
+          "value": "8.7%"
+        },
+        {
+          "label": "Ad ROI",
+          "value": "3.4x"
+        }
+      ],
+      "features": [
+        "Hollywood cinematic DaVinci Resolve color grade",
+        "Custom impact sound effects & audio mastering",
+        "Dynamic speed ramping & motion blur transitions",
+        "4K 60FPS social & broadcast Master export"
+      ],
+      "toolsUsed": [
+        "Premiere Pro",
+        "DaVinci Resolve",
+        "After Effects"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-reels-suite",
+      "title": "Aura Dining - Viral Instagram Reels & TikTok Suite",
+      "category": "Video Editing",
+      "subcategory": "Reels",
+      "shortDescription": "High-converting vertical short-form video package with kinetic captions and trending sound design.",
+      "longDescription": "Created a suite of 10 viral vertical video edits for Aura Culinary Group. Optimized for Instagram Reels and TikTok with hook-driven opening frames, animated pop-up captions, and sound effects.",
+      "image": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Reels",
+        "TikTok",
+        "Shorts",
+        "CapCut Pro",
+        "Video Editing"
+      ],
+      "client": "Aura Culinary Group",
+      "year": "2026",
+      "isFeatured": true,
+      "kpis": [
+        {
+          "label": "Organic Impressions",
+          "value": "850K+"
+        },
+        {
+          "label": "Audience Retention",
+          "value": "78%"
+        }
+      ],
+      "features": [
+        "Hook-oriented fast 3-second opening cuts",
+        "Animated word-by-word kinetic subtitle captions",
+        "Trending audio beat matching & SFX hits",
+        "9:16 vertical ratio optimized for mobile feeds"
+      ],
+      "toolsUsed": [
+        "CapCut Pro",
+        "Premiere Pro",
+        "After Effects"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "proj-motion-explainer",
+      "title": "Nexus Cloud AI - 2D Motion Graphics Explainer",
+      "category": "Video Editing",
+      "subcategory": "Brand",
+      "shortDescription": "Sleek 2D vector animation and kinetic typography explaining complex AI infrastructure in 60 seconds.",
+      "longDescription": "Designed and animated a vector motion graphics explainer video for Nexus Cloud. Translated complex cloud infrastructure concepts into engaging visual animations with custom voiceover audio sync.",
+      "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80",
+      "tags": [
+        "Motion Graphics",
+        "After Effects",
+        "Explainer Video",
+        "Vector Animation"
+      ],
+      "client": "Nexus AI Technologies",
+      "year": "2026",
+      "isFeatured": true,
+      "features": [
+        "Custom vector UI mockups & particle transitions",
+        "Professional studio voiceover audio levelling",
+        "Kinetic typography title cards & lower thirds",
+        "1080p & 4K widescreen exports"
+      ],
+      "toolsUsed": [
+        "After Effects",
+        "Illustrator",
+        "Premiere Pro"
+      ],
+      "isPublished": true
+    }
+  ],
+  "services": [
+    {
+      "id": "serv-web-dev",
+      "title": "Website Development",
+      "category": "Websites",
+      "shortDesc": "Custom, high-performing websites built with React and modern web technologies to scale your brand.",
+      "fullDesc": "We engineer lightning-fast, visually striking websites engineered for conversion, accessibility, and search engine dominant rankings. From sleek single-page landing experiences to complex web portals.",
+      "iconName": "Code2",
+      "deliverables": [
+        "Landing Pages",
+        "Business Websites",
+        "Portfolio Websites",
+        "Restaurant & Cafe Portals",
+        "Corporate Platforms",
+        "Educational Institutions Websites",
+        "Real Estate Listing Portals"
+      ],
+      "technologies": [
+        "React 19",
+        "Vite",
+        "Tailwind CSS",
+        "Framer Motion",
+        "TypeScript",
+        "SEO Optimization"
+      ],
+      "idealFor": [
+        "Startups",
+        "Local Businesses",
+        "Restaurants",
+        "Corporate Enterprises",
+        "Real Estate Agencies"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "serv-dash-dev",
+      "title": "Dashboard Development",
+      "category": "Dashboards",
+      "shortDesc": "Turn raw spreadsheet chaos into clear, actionable business intelligence dashboards.",
+      "fullDesc": "We transform complex datasets into interactive, automated visual dashboards in Excel, Power BI, and Tableau. Gain instant clarity into revenue, inventory, HR, and sales operations.",
+      "iconName": "LayoutDashboard",
+      "deliverables": [
+        "Excel Automation & VBA Dashboards",
+        "Power BI Cloud Executive Portals",
+        "Tableau Visual Analytics",
+        "Custom KPI & Sales Trackers",
+        "Inventory & Warehouse Intelligence",
+        "Financial & Cash Flow Models"
+      ],
+      "technologies": [
+        "Microsoft Excel",
+        "Power BI",
+        "Tableau",
+        "Power Query",
+        "DAX",
+        "VBA Macros"
+      ],
+      "idealFor": [
+        "C-Suite Executives",
+        "Finance Teams",
+        "Sales Managers",
+        "Supply Chain Officers",
+        "Retailers"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "serv-graphic-design",
+      "title": "Poster & Graphic Design",
+      "category": "Design",
+      "shortDesc": "Commercial marketing posters, event flyers, and visual graphics that command attention.",
+      "fullDesc": "We craft high-impact promotional posters, social media campaign kits, and brand identity systems that differentiate your business in competitive markets.",
+      "iconName": "Palette",
+      "deliverables": [
+        "Advertisement Posters",
+        "Business & Corporate Flyers",
+        "Social Media Campaign Kits",
+        "Event & Festival Posters",
+        "Restaurant & Menu Design",
+        "Healthcare & Real Estate Posters"
+      ],
+      "technologies": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Figma",
+        "InDesign",
+        "Brand Guidelines"
+      ],
+      "idealFor": [
+        "Brands",
+        "Event Organizers",
+        "Restaurants",
+        "Healthcare Providers",
+        "Retail Chains"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "serv-video-editing",
+      "title": "Video Editing & Motion",
+      "category": "Video Editing",
+      "shortDesc": "Cinematic commercial edits, viral Instagram Reels/Shorts, and dynamic motion graphics.",
+      "fullDesc": "We produce captivating video content that keeps viewers engaged. From high-speed social media Shorts and Instagram Reels to full commercial brand promos, event aftermovies, and motion graphics.",
+      "iconName": "Film",
+      "deliverables": [
+        "Instagram Reels & TikTok Shorts Suite",
+        "Commercial Brand Advertisements",
+        "YouTube Video Editing & Thumbnails",
+        "Motion Graphics & Title Animations",
+        "Event Aftermovies & Promos",
+        "Podcast Editing & Auto Subtitles"
+      ],
+      "technologies": [
+        "Premiere Pro",
+        "After Effects",
+        "DaVinci Resolve",
+        "CapCut Pro",
+        "Color Grading",
+        "Sound Design"
+      ],
+      "idealFor": [
+        "Content Creators",
+        "Brands & Agencies",
+        "Event Hosters",
+        "E-commerce Brands",
+        "Influencers"
+      ],
+      "isPublished": true
+    }
+  ],
+  "pricing": [
+    {
+      "id": "price-post-basic",
+      "title": "Basic Poster",
+      "category": "Design",
+      "tier": "Basic",
+      "price": "₹299",
+      "deliveryTime": "1–2 Working Days",
+      "revisions": "1 Revision",
+      "description": "A professional promotional poster designed for social media, announcements, and simple business promotions.",
+      "features": [
+        "1 High-Resolution Poster",
+        "JPG & PNG Formats",
+        "Social Media Ready",
+        "Standard Design Layout",
+        "1 Revision",
+        "Final Design File"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-post-std",
+      "title": "Standard Campaign",
+      "category": "Design",
+      "tier": "Standard",
+      "popular": true,
+      "price": "₹999",
+      "deliveryTime": "2–3 Working Days",
+      "revisions": "2 Revisions",
+      "description": "A creative poster package designed for promotional campaigns, events, products, and business marketing.",
+      "features": [
+        "3 Poster Designs",
+        "Multiple Social Media Sizes",
+        "Photo Editing & Retouching",
+        "Print & Digital Ready",
+        "Consistent Campaign Style",
+        "2 Revisions",
+        "Final Design Files"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-post-prem",
+      "title": "Premium Brand Campaign",
+      "category": "Design",
+      "tier": "Premium",
+      "price": "₹2,499",
+      "deliveryTime": "3–5 Working Days",
+      "revisions": "3 Revisions",
+      "description": "A complete creative package for businesses launching campaigns, products, offers, or important brand promotions.",
+      "features": [
+        "5 Promotional Posters",
+        "Social Media Creative Set",
+        "Advanced Photo Editing",
+        "Campaign Visual Direction",
+        "Print & Digital Formats",
+        "3 Revisions",
+        "Editable Source Files"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-web-landing",
+      "title": "Landing Page",
+      "category": "Websites",
+      "tier": "Basic",
+      "price": "₹3,999",
+      "deliveryTime": "3–5 Working Days",
+      "revisions": "1 Revision Round",
+      "description": "A focused, responsive one-page website for businesses, products, services, campaigns, or personal brands.",
+      "features": [
+        "Custom One-Page Website",
+        "Mobile Responsive Design",
+        "Contact / Enquiry Form",
+        "Basic SEO Setup",
+        "Social Media Integration",
+        "Deployment Assistance",
+        "1 Revision Round"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-web-biz",
+      "title": "Business Website",
+      "category": "Websites",
+      "tier": "Standard",
+      "popular": true,
+      "price": "₹7,999",
+      "deliveryTime": "7–10 Working Days",
+      "revisions": "2 Revision Rounds",
+      "description": "A professional multi-page website designed to establish your business online and provide customers with a clear digital experience.",
+      "features": [
+        "Up to 5 Pages",
+        "Responsive Design",
+        "Contact & Enquiry Forms",
+        "Google Maps Integration",
+        "Social Media Integration",
+        "Basic SEO Setup",
+        "Website Deployment",
+        "2 Revision Rounds"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-web-custom",
+      "title": "Advanced Website",
+      "category": "Websites",
+      "tier": "Premium",
+      "price": "₹14,999+",
+      "deliveryTime": "10–20 Working Days",
+      "revisions": "3 Revision Rounds",
+      "description": "A customized website for businesses requiring advanced functionality, integrations, and a more tailored digital experience.",
+      "features": [
+        "Custom Page Structure",
+        "Advanced UI & Animations",
+        "Forms & Integrations",
+        "API / Database Integration",
+        "Custom Features",
+        "SEO & Performance Optimization",
+        "Deployment Assistance",
+        "3 Revision Rounds"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-dash-excel",
+      "title": "Excel Dashboard",
+      "category": "Dashboards",
+      "tier": "Basic",
+      "price": "₹1,999",
+      "deliveryTime": "2–4 Working Days",
+      "revisions": "1 Revision",
+      "description": "A clean and interactive Excel dashboard designed to organize business data and make important information easier to understand.",
+      "features": [
+        "Interactive Dashboard",
+        "Charts & Visualizations",
+        "Pivot Tables & Slicers",
+        "Basic Data Cleaning",
+        "Data Entry Structure",
+        "Basic Automation",
+        "1 Revision"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-dash-pbi",
+      "title": "Power BI Dashboard",
+      "category": "Dashboards",
+      "tier": "Standard",
+      "popular": true,
+      "price": "₹3,999",
+      "deliveryTime": "4–7 Working Days",
+      "revisions": "2 Revisions",
+      "description": "An interactive Power BI dashboard that transforms business data into clear visual reports and useful performance insights.",
+      "features": [
+        "Interactive Power BI Report",
+        "Multiple Dashboard Views",
+        "KPI Cards",
+        "Data Transformation",
+        "Basic DAX Measures",
+        "Custom Visualizations",
+        "Dashboard Design",
+        "2 Revisions"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-dash-tab",
+      "title": "Advanced Analytics Dashboard",
+      "category": "Dashboards",
+      "tier": "Premium",
+      "price": "₹6,999+",
+      "deliveryTime": "7–12 Working Days",
+      "revisions": "3 Revisions",
+      "description": "A customized analytics dashboard for businesses requiring deeper reporting, multiple data sources, and advanced performance tracking.",
+      "features": [
+        "Multi-Page Dashboard",
+        "Multiple Data Sources",
+        "Advanced Calculations",
+        "KPI & Performance Tracking",
+        "Custom Visualizations",
+        "Interactive Filters",
+        "Reporting & Analysis",
+        "3 Revisions"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-video-reels",
+      "title": "Social Reels & Shorts",
+      "category": "Video Editing",
+      "tier": "Basic",
+      "price": "₹499",
+      "deliveryTime": "1–2 Working Days",
+      "revisions": "1 Revision",
+      "description": "Short-form video editing designed for Instagram Reels, YouTube Shorts, and other social media platforms.",
+      "features": [
+        "1 Short Video",
+        "Up to 60 Seconds",
+        "Clean Cuts & Transitions",
+        "Captions / Subtitles",
+        "Background Music",
+        "Basic Sound Effects",
+        "1080×1920 Export",
+        "1 Revision"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-video-commercial",
+      "title": "Promotional Video",
+      "category": "Video Editing",
+      "tier": "Standard",
+      "popular": true,
+      "price": "₹1,999",
+      "deliveryTime": "3–5 Working Days",
+      "revisions": "2 Revisions",
+      "description": "Professional promotional video editing for businesses, products, services, events, and digital campaigns.",
+      "features": [
+        "Up to 2–3 Minute Video",
+        "Professional Video Editing",
+        "Transitions & Effects",
+        "Basic Color Correction",
+        "Music & Sound Effects",
+        "Text & Motion Elements",
+        "Multiple Format Export",
+        "2 Revisions"
+      ],
+      "isPublished": true
+    },
+    {
+      "id": "price-video-motion",
+      "title": "Brand & Cinematic Video",
+      "category": "Video Editing",
+      "tier": "Premium",
+      "price": "₹3,999+",
+      "deliveryTime": "5–7 Working Days",
+      "revisions": "3 Revisions",
+      "description": "A premium video editing package for brand promotions, launches, campaigns, and cinematic digital content.",
+      "features": [
+        "Advanced Video Editing",
+        "Professional Color Grading",
+        "Motion Graphics",
+        "Sound Design",
+        "Custom Titles & Graphics",
+        "Social Media Versions",
+        "High-Quality Final Export",
+        "3 Revisions"
+      ],
+      "isPublished": true
+    }
+  ],
+  "processSteps": [
+    {
+      "stepNumber": 1,
+      "title": "Requirement Discussion",
+      "subtitle": "Discovery & Consultation",
+      "description": "We listen to your business vision, analyze target audience requirements, and establish clear project milestones.",
+      "duration": "Day 1",
+      "deliverables": [
+        "Discovery Brief",
+        "Scope Agreement",
+        "Project Timeline Estimate"
+      ],
+      "icon": "MessageSquare",
+      "isPublished": true
+    },
+    {
+      "stepNumber": 2,
+      "title": "Strategic Planning",
+      "subtitle": "Architecture & Wireframing",
+      "description": "We formulate the visual layout, define key metrics for dashboards, or architect the React component hierarchy.",
+      "duration": "Days 2 - 3",
+      "deliverables": [
+        "UX Wireframes",
+        "Data Model Blueprint",
+        "Content Structure"
+      ],
+      "icon": "Compass",
+      "isPublished": true
+    },
+    {
+      "stepNumber": 3,
+      "title": "Creative Design",
+      "subtitle": "High-Fidelity Visuals",
+      "description": "Our design team crafts bespoke website mockups, dashboard layouts, or luxury poster artwork with pixel precision.",
+      "duration": "Days 4 - 6",
+      "deliverables": [
+        "Figma High-Fi Mockups",
+        "Color & Type Tokens",
+        "Design Approval Request"
+      ],
+      "icon": "Palette",
+      "isPublished": true
+    },
+    {
+      "stepNumber": 4,
+      "title": "Development & Build",
+      "subtitle": "Engineering Excellence",
+      "description": "We code modern websites using React & Tailwind, or build Power Query DAX models and VBA scripts for dashboards.",
+      "duration": "Days 7 - 12",
+      "deliverables": [
+        "Staging Web URL",
+        "Interactive BI Model",
+        "Clean Production Code"
+      ],
+      "icon": "Code2",
+      "isPublished": true
+    },
+    {
+      "stepNumber": 5,
+      "title": "Testing & Optimization",
+      "subtitle": "Quality Assurance",
+      "description": "Rigorous cross-browser testing, mobile responsiveness audit, Lighthouse speed tuning, and data formula verification.",
+      "duration": "Days 13 - 14",
+      "deliverables": [
+        "Lighthouse 95+ Audit",
+        "Data Accuracy Sign-Off",
+        "Bug Fix Log"
+      ],
+      "icon": "CheckCircle2",
+      "isPublished": true
+    },
+    {
+      "stepNumber": 6,
+      "title": "Final Delivery & Launch",
+      "subtitle": "Going Live",
+      "description": "Deployment to production servers (Vercel/Cloud Run) or handoff of dashboard files and print-ready high-res assets.",
+      "duration": "Launch Day",
+      "deliverables": [
+        "Live Web Domain",
+        "Source Files & Assets",
+        "Copyright Ownership"
+      ],
+      "icon": "Rocket",
+      "isPublished": true
+    },
+    {
+      "stepNumber": 7,
+      "title": "Support & Growth",
+      "subtitle": "Post-Launch Partnership",
+      "description": "Dedicated post-launch technical assistance, maintenance updates, and advice to continue growing your digital reach.",
+      "duration": "Ongoing 24/7",
+      "deliverables": [
+        "SLA Support Channel",
+        "User Documentation",
+        "Monthly Health Checks"
+      ],
+      "icon": "ShieldCheck",
+      "isPublished": true
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-gen-1",
+      "question": "What services does SM DIGITAL STUDIO offer?",
+      "answer": "We provide website development, dashboard development, graphic and poster design, and professional video editing.",
+      "category": "General",
+      "isPublished": true
+    },
+    {
+      "id": "faq-gen-2",
+      "question": "Do you work with clients remotely?",
+      "answer": "Yes. SM DIGITAL STUDIO operates online, allowing us to work with clients remotely and manage projects digitally from start to finish.",
+      "category": "General",
+      "isPublished": true
+    },
+    {
+      "id": "faq-gen-3",
+      "question": "How do I start a project?",
+      "answer": "Simply contact us or submit a project enquiry through our website. We'll understand your requirements and discuss the next steps.",
+      "category": "General",
+      "isPublished": true
+    },
+    {
+      "id": "faq-price-1",
+      "question": "How much do your services cost?",
+      "answer": "Pricing depends on the type, scope, features, and requirements of your project. Our packages provide starting prices, and you can request a customized quote for your exact requirements.",
+      "category": "Pricing & Packages",
+      "isPublished": true
+    },
+    {
+      "id": "faq-price-2",
+      "question": "Can I request a custom package?",
+      "answer": "Yes. We can combine different services and create a package based on your business goals, requirements, and budget.",
+      "category": "Pricing & Packages",
+      "isPublished": true
+    },
+    {
+      "id": "faq-price-3",
+      "question": "Can I get multiple services for one project?",
+      "answer": "Yes. You can combine services such as website development, posters, video editing, and dashboards into one customized project.",
+      "category": "Pricing & Packages",
+      "isPublished": true
+    },
+    {
+      "id": "faq-del-1",
+      "question": "How long does a project take?",
+      "answer": "Delivery time depends on the type, complexity, and scope of the project. We'll discuss and confirm the expected timeline before work begins.",
+      "category": "Project & Delivery",
+      "isPublished": true
+    },
+    {
+      "id": "faq-del-2",
+      "question": "Do you provide revisions?",
+      "answer": "Yes. Revisions are included according to the selected package and the project scope agreed upon before starting.",
+      "category": "Project & Delivery",
+      "isPublished": true
+    },
+    {
+      "id": "faq-del-3",
+      "question": "What happens after I approve the project?",
+      "answer": "Once the requirements and scope are confirmed, we begin the project according to the agreed plan and keep you updated throughout the process.",
+      "category": "Project & Delivery",
+      "isPublished": true
+    },
+    {
+      "id": "faq-web-1",
+      "question": "Can you help with website hosting and deployment?",
+      "answer": "Yes. We can assist with website deployment and the technical setup required to make your website live.",
+      "category": "Website Development",
+      "isPublished": true
+    },
+    {
+      "id": "faq-web-2",
+      "question": "Can you build a website according to my business requirements?",
+      "answer": "Yes. We can create a website based on your business, target audience, content, functionality, and design requirements.",
+      "category": "Website Development",
+      "isPublished": true
+    },
+    {
+      "id": "faq-dash-1",
+      "question": "Do you create business dashboards?",
+      "answer": "Yes. We create interactive dashboards using Microsoft Excel, Power Query, Power BI, and Tableau, depending on the project requirements.",
+      "category": "Dashboards & Analytics",
+      "isPublished": true
+    },
+    {
+      "id": "faq-dash-2",
+      "question": "Can you work with my existing business data?",
+      "answer": "Yes. We can work with suitable existing data sources and help organize, transform, and visualize the information into a more useful dashboard.",
+      "category": "Dashboards & Analytics",
+      "isPublished": true
+    },
+    {
+      "id": "faq-media-1",
+      "question": "Can you create promotional content for my business?",
+      "answer": "Yes. We create posters, social media creatives, promotional graphics, reels, and video content designed around your business and campaign requirements.",
+      "category": "Design & Video",
+      "isPublished": true
+    },
+    {
+      "id": "faq-media-2",
+      "question": "Can you create content for social media?",
+      "answer": "Yes. We can create platform-ready visual and video content for social media campaigns, promotions, announcements, and brand communication.",
+      "category": "Design & Video",
+      "isPublished": true
+    },
+    {
+      "id": "faq-sup-1",
+      "question": "Do you provide support after delivery?",
+      "answer": "Yes. Post-delivery assistance can be provided depending on the project scope and selected support arrangement.",
+      "category": "Support",
+      "isPublished": true
+    },
+    {
+      "id": "faq-sup-2",
+      "question": "Can I request updates or improvements later?",
+      "answer": "Yes. Additional updates, improvements, and new features can be discussed and quoted separately based on your requirements.",
+      "category": "Support",
+      "isPublished": true
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "name": "Marcus Vance",
+      "role": "Managing Director",
+      "company": "Vanguard Retail Inc.",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "content": "SM DIGITAL STUDIO transformed our messy spreadsheets into a sleek Power BI dashboard. Our leadership team saves over 15 hours every single week in reporting time!",
+      "rating": 5,
+      "projectType": "Dashboard Development",
+      "isPublished": true
+    },
+    {
+      "id": "test-2",
+      "name": "Elena Rostova",
+      "role": "Founder & CEO",
+      "company": "Aura Culinary Group",
+      "avatar": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80",
+      "content": "Our restaurant online bookings jumped by 142% within three weeks of launching our new website. The design is breathtaking and works flawlessly on mobile phones.",
+      "rating": 5,
+      "projectType": "Website Development",
+      "isPublished": true
+    },
+    {
+      "id": "test-3",
+      "name": "David Chen",
+      "role": "Head of Growth",
+      "company": "FutureX Tech Summit",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
+      "content": "The promotional posters and event trailer video produced for our tech summit drove record engagement and sold out tickets faster than ever.",
+      "rating": 5,
+      "projectType": "Poster & Video Production",
+      "isPublished": true
+    },
+    {
+      "id": "test-4",
+      "name": "Sarah Jenkins",
+      "role": "Brand Lead",
+      "company": "Apex Performance Motors",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80",
+      "content": "Their video editing team delivered our commercial ad with unbelievable sound design and cinematic color grading. Over 1.2M views on social media in under 2 weeks!",
+      "rating": 5,
+      "projectType": "Video Editing",
+      "isPublished": true
+    }
+  ],
+  "stats": [
+    {
+      "label": "Poster Designs",
+      "value": 50,
+      "suffix": "+",
+      "description": "High-impact creative marketing graphics delivered"
+    },
+    {
+      "label": "Excel & BI Dashboards",
+      "value": 15,
+      "suffix": "+",
+      "description": "Automated analytics portals created for executive leadership"
+    },
+    {
+      "label": "Live Websites Built",
+      "value": 25,
+      "suffix": "+",
+      "description": "High-converting custom web applications published"
+    },
+    {
+      "label": "Commitment Rating",
+      "value": 100,
+      "suffix": "%",
+      "description": "On-time delivery and uncompromised code quality"
+    },
+    {
+      "label": "Client Support",
+      "value": 24,
+      "suffix": "/7",
+      "description": "Dedicated post-launch technical assistance & monitoring"
+    }
+  ],
+  "techStack": [
+    {
+      "id": "tech-react",
+      "name": "React",
+      "category": "Web Development",
+      "experienceLevel": "Advanced (Primary Production)",
+      "subtitle": "Modern component-based web development",
+      "icon": "Atom",
+      "isPublished": true
+    },
+    {
+      "id": "tech-js",
+      "name": "JavaScript",
+      "category": "Web Development",
+      "experienceLevel": "Advanced (Primary Production)",
+      "subtitle": "Interactive and functional web experiences",
+      "icon": "Code2",
+      "isPublished": true
+    },
+    {
+      "id": "tech-htmlcss",
+      "name": "HTML & CSS",
+      "category": "Web Development",
+      "experienceLevel": "Advanced (Primary Production)",
+      "subtitle": "Responsive website structure and styling",
+      "icon": "Layers",
+      "isPublished": true
+    },
+    {
+      "id": "tech-tailwind",
+      "name": "Tailwind CSS",
+      "category": "Web Development",
+      "experienceLevel": "Advanced (Primary Production)",
+      "subtitle": "Modern responsive interface design",
+      "icon": "Palette",
+      "isPublished": true
+    },
+    {
+      "id": "tech-vite",
+      "name": "Vite",
+      "category": "Web Development",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Fast modern web development workflow",
+      "icon": "Zap",
+      "isPublished": true
+    },
+    {
+      "id": "tech-motion",
+      "name": "Framer Motion",
+      "category": "Web Development",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Smooth animations and interactive experiences",
+      "icon": "Sparkles",
+      "isPublished": true
+    },
+    {
+      "id": "tech-excel",
+      "name": "Microsoft Excel",
+      "category": "Analytics",
+      "experienceLevel": "Advanced (Primary Production)",
+      "subtitle": "Business reporting and data analysis",
+      "icon": "FileSpreadsheet",
+      "isPublished": true
+    },
+    {
+      "id": "tech-powerquery",
+      "name": "Power Query",
+      "category": "Analytics",
+      "experienceLevel": "Advanced (Primary Production)",
+      "subtitle": "Data cleaning and transformation",
+      "icon": "Database",
+      "isPublished": true
+    },
+    {
+      "id": "tech-powerbi",
+      "name": "Power BI",
+      "category": "Analytics",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Interactive business intelligence dashboards",
+      "icon": "BarChart3",
+      "isPublished": true
+    },
+    {
+      "id": "tech-vba",
+      "name": "VBA",
+      "category": "Analytics",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Excel automation and workflow enhancement",
+      "icon": "Terminal",
+      "isPublished": true
+    },
+    {
+      "id": "tech-tableau",
+      "name": "Tableau",
+      "category": "Analytics",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Interactive data visualization",
+      "icon": "PieChart",
+      "isPublished": true
+    },
+    {
+      "id": "tech-figma",
+      "name": "Figma",
+      "category": "Design",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "UI design and visual prototyping",
+      "icon": "Figma",
+      "isPublished": true
+    },
+    {
+      "id": "tech-photoshop",
+      "name": "Adobe Photoshop",
+      "category": "Design",
+      "experienceLevel": "Advanced (Primary Production)",
+      "subtitle": "Professional graphic and image editing",
+      "icon": "Image",
+      "isPublished": true
+    },
+    {
+      "id": "tech-illustrator",
+      "name": "Adobe Illustrator",
+      "category": "Design",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Vector graphics and visual design",
+      "icon": "PenTool",
+      "isPublished": true
+    },
+    {
+      "id": "tech-canva",
+      "name": "Canva",
+      "category": "Design",
+      "experienceLevel": "Advanced (Primary Production)",
+      "subtitle": "Fast social media and marketing creatives",
+      "icon": "Layout",
+      "isPublished": true
+    },
+    {
+      "id": "tech-premiere",
+      "name": "Adobe Premiere Pro",
+      "category": "Video",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Professional video editing",
+      "icon": "Video",
+      "isPublished": true
+    },
+    {
+      "id": "tech-aftereffects",
+      "name": "Adobe After Effects",
+      "category": "Video",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Motion graphics and visual effects",
+      "icon": "Film",
+      "isPublished": true
+    },
+    {
+      "id": "tech-davinci",
+      "name": "DaVinci Resolve",
+      "category": "Video",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Video editing and color grading",
+      "icon": "Clapperboard",
+      "isPublished": true
+    },
+    {
+      "id": "tech-capcut",
+      "name": "CapCut",
+      "category": "Video",
+      "experienceLevel": "Advanced (Primary Production)",
+      "subtitle": "Short-form social media editing",
+      "icon": "Zap",
+      "isPublished": true
+    },
+    {
+      "id": "tech-git",
+      "name": "Git",
+      "category": "Deployment",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Version control and project management",
+      "icon": "GitBranch",
+      "isPublished": true
+    },
+    {
+      "id": "tech-github",
+      "name": "GitHub",
+      "category": "Deployment",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Code collaboration and repository management",
+      "icon": "Github",
+      "isPublished": true
+    },
+    {
+      "id": "tech-vercel",
+      "name": "Vercel",
+      "category": "Deployment",
+      "experienceLevel": "Intermediate (Proficient)",
+      "subtitle": "Modern web deployment and hosting",
+      "icon": "Globe",
+      "isPublished": true
+    }
+  ],
+  "timelineMilestones": [
+    {
+      "id": "tl-1",
+      "year": "2026",
+      "title": "The Beginning",
+      "desc": "Started with a vision to combine creativity, technology, and data under one digital studio.",
+      "isPublished": true
+    },
+    {
+      "id": "tl-2",
+      "year": "2026",
+      "title": "Expanding Our Skills",
+      "desc": "Built capabilities across websites, dashboards, graphic design, and video editing.",
+      "isPublished": true
+    },
+    {
+      "id": "tl-3",
+      "year": "2026",
+      "title": "Building Our Portfolio",
+      "desc": "Turned ideas into real digital projects while continuously learning and improving.",
+      "isPublished": true
+    },
+    {
+      "id": "tl-4",
+      "year": "2026",
+      "title": "The Journey Continues",
+      "desc": "Officially launched SM DIGITAL STUDIO to help growing businesses build a stronger digital presence.",
+      "isPublished": true
+    }
+  ],
+  "addOns": [
+    {
+      "id": "addon-source-ownership",
+      "name": "Source Files & Full Ownership",
+      "description": "Complete uncompressed source code, master Figma UI design tokens, database schemas, and 100% perpetual commercial intellectual property rights.",
+      "price": 12,
+      "priceINR": 999,
+      "category": "Websites",
+      "isActive": true
+    },
+    {
+      "id": "addon-priority-delivery",
+      "name": "Priority Delivery",
+      "description": "Expedited sprint queue with dedicated daily developer milestone tracking and 24–48h fast-track turnaround guarantee.",
+      "price": 12,
+      "priceINR": 999,
+      "category": "All",
+      "isActive": true
+    },
+    {
+      "id": "addon-seo-performance",
+      "name": "SEO & Performance Optimization",
+      "description": "Core Web Vitals 95+ score optimization, meta tags, OpenGraph cards, schema markup, and Google Search Console index readiness.",
+      "price": 18,
+      "priceINR": 1499,
+      "category": "Websites",
+      "isActive": true
+    },
+    {
+      "id": "addon-maintenance-6m",
+      "name": "6-Month Website Maintenance",
+      "description": "Security updates, content changes, bug fixes, backups, and routine technical maintenance.",
+      "price": 59,
+      "priceINR": 4999,
+      "category": "Websites",
+      "isActive": true
+    },
+    {
+      "id": "addon-print-master-files",
+      "name": "Print-Ready Master Files",
+      "description": "High-resolution PDF, PNG, SVG and editable source files for print and digital use.",
+      "price": 9.99,
+      "priceINR": 799,
+      "category": "Design",
+      "isActive": true
+    },
+    {
+      "id": "addon-motion-sound-fx",
+      "name": "Motion Graphics & Premium Sound Design",
+      "description": "Animated typography, transitions, visual effects, sound effects, and audio enhancement.",
+      "price": 24,
+      "priceINR": 1999,
+      "category": "Video Editing",
+      "isActive": true
+    }
+  ],
+  "adminAuth": {
+    "passwordHash": "ee1e98fe33e1ced2dfc7252c5375bf87335edc4fac8b39ded0e74254ea3890b3998a08e5a2b1e381890207c66e32331ec3f7d282914d9d7c842eb04fba450b8b",
+    "salt": "497d3bff364e56ac6ca9539796b7583c",
+    "lastUpdated": "2026-08-17T16:59:51.866Z"
+  },
+  "inquiries": [],
+  "auditLogs": [
+    {
+      "id": "log-1786985991866",
+      "timestamp": "2026-08-17T16:59:51.866Z",
+      "action": "DB_INITIALIZED",
+      "details": "Production CMS Database initialized with default verified seed data"
+    }
+  ]
+}
